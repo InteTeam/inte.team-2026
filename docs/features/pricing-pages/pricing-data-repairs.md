@@ -58,7 +58,7 @@ Acceptance Criteria once all categories are captured.
 |---|---|
 | Medium, HQ drop-off | £60–£65 |
 | Medium, partner drop-off point | £65 |
-| High priority, either location | £90 |
+| High priority, Livingston HQ only | £90 |
 | £120 tier | Only if: (a) customer wants it done same-visit/while they wait, **or** (b) trace damage — port can no longer connect to the mainboard because the traces themselves are gone (harder repair) |
 
 Most customers land in the **£60–£90** range.
